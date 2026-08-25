@@ -2,6 +2,19 @@
 
 > An AI-powered document question-answering system that allows users to upload PDF files and ask questions about their content using Retrieval-Augmented Generation (RAG).
 
+A beginner-friendly RAG application built with **Python, Streamlit, LangChain, ChromaDB, and OpenRouter**.
+
+Upload your documents, build a searchable knowledge base, and ask questions using natural language.
+---
+
+![Python](https://img.shields.io/badge/Python-3.13%2B-blue)
+![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-red)
+![LangChain](https://img.shields.io/badge/LangChain-RAG-green)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector%20Database-orange)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-LLM-purple)
+![RAG](https://img.shields.io/badge/AI-RAG-blueviolet)
+![GitHub](https://img.shields.io/badge/Hosted-GitHub-black)
+
 ## 🚀 Overview
 
 **PDF RAG Assistant** is a beginner-friendly RAG application built with **Python, Streamlit, LangChain, ChromaDB, and OpenRouter**.
@@ -35,7 +48,50 @@ The project is intentionally kept simple so beginners can understand the complet
 - ⚡ Beginner-friendly architecture
 
 ---
+## 🖥️ Screenshots
 
+### Main Interface
+
+The PDF RAG Assistant provides a clean document workspace where users can upload PDF files, select documents, and build the knowledge base.
+
+<img width="1578" height="893" alt="pdf rag ui page" src="https://github.com/user-attachments/assets/68464a95-0e69-4a5f-8642-95a1c9593616" />
+
+
+### 🤖AI Question Answering
+
+After building the knowledge base, users can ask questions about their selected PDFs. The application retrieves relevant content and generates an answer with source PDF and page information.
+
+<img width="996" height="731" alt="second page ui" src="https://github.com/user-attachments/assets/dad27960-cb2a-4fb5-ab4c-c0f7125f36df" />
+
+---
+
+## 🎬 Demo
+
+The application demonstrates the complete RAG workflow:
+
+```text
+Upload PDF
+    ↓
+Select Document
+    ↓
+Build Knowledge Base
+    ↓
+Extract & Chunk Text
+    ↓
+Generate Embeddings
+    ↓
+Store in ChromaDB
+    ↓
+Ask Question
+    ↓
+Semantic Search
+    ↓
+Retrieve Relevant Context
+    ↓
+Generate AI Answer
+    ↓
+Display Sources
+```
 ## 🧠 How RAG Works
 
 The application follows this pipeline:
